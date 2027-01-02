@@ -89,7 +89,7 @@
     "devDependencies": {
         "@types/node": "26.6.12",
         "@types/node-fetch": "3.0.2",
-        "@types/vscode": "=1.150.0",
+        "@types/vscode": "1.97.0",
         "esbuild": "0.28.2",
         "eslint": "10.17.0",
         "typescript": "7.1.2"
